@@ -1,0 +1,12 @@
+Text Dark 1 - #7E7E7E (126,126,126)
+
+Text Dark 2 - #6B6B6B (107,107,107)
+
+Accent 1 - #902B20 (144,43,32)
+Accent 2 - #C0392B (192,57,43)
+Accent 3 - #CE4E41 (206,78,65)
+Accent 4 - #DC6E62 (220,110,98)
+Accent 5 - #E28A81 (226,138,129)
+Accent 6 - #EEB7B1 (238, 183,177)
+Hyperlink - #F33B48 (243,59,72)
+Followed Hyperlink - #FFC000 (255,192,0)
